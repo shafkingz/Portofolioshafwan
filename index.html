@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Portofolio Shafwan</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    .navbar {
+      background-color: #1e3a8a;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 60px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .navbar .logo {
+      font-weight: 600;
+      font-size: 1.2rem;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background-color: #e5ecf7;
+      padding: 50px 60px;
+    }
+
+    .hero-content {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background-color: #f9fafb;
+      object-fit: cover;
+    }
+
+    .hero-text h1 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      color: #111827;
+    }
+
+    .hero-text p {
+      color: #374151;
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text button {
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background 0.3s ease;
+    }
+
+    .hero-text button:hover {
+      background-color: #244cc8;
+    }
+
+    .experience {
+      padding: 50px 60px;
+    }
+
+    .experience h2 {
+      font-size: 1.5rem;
+      margin-bottom: 25px;
+      border-bottom: 2px solid #1e3a8a;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .experience-box {
+      background-color: #dbe8f6;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .experience-box p {
+      margin-bottom: 8px;
+      color: #1f2937;
+    }
+
+    .experience-box strong {
+      color: #111827;
+    }
+
+    .projects {
+      background-color: #dbe8f6;
+      padding: 50px 60px;
+      text-align: center;
+    }
+
+    .projects h2 {
+      font-size: 1.5rem;
+      margin-bottom: 25px;
+    }
+
+    .project-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .project-card {
+      background-color: #f2f7fc;
+      border-radius: 8px;
+      width: 160px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-img {
+      width: 100%;
+      height: 100px;
+      background-color: #eef4fa;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: #111827;
+    }
+
+    .project-card button {
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .project-card button:hover {
+      background-color: #244cc8;
+    }
+
+    footer {
+      background-color: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 14px 0;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        padding: 10px 25px;
+      }
+
+      .hero {
+        padding: 40px 25px;
+      }
+
+      .hero-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-img {
+        width: 120px;
+        height: 120px;
+      }
+
+      .projects {
+        padding: 40px 25px;
+      }
+
+      .project-card {
+        width: 45%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 15px;
+      }
+
+      .nav-links {
+        gap: 15px;
+      }
+
+      .hero-img {
+        width: 110px;
+        height: 110px;
+      }
+
+      .project-card {
+        width: 100%;
+      }
+
+      .experience,
+      .projects {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">Shafwan Nola Insany</div>
+      <ul class="nav-links">
+        <li><a href="index.html" target="_self">Home</a></li>
+        <li><a href="Tentang Saya.html" target="_self">Tentang Saya</a></li>
+        <li><a href="Portofolio.html" target="_self">Portofolio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Profil" class="hero-img">
+      <div class="hero-text">
+        <h1>Shafwan</h1>
+        <p>
+          Saya adalah seorang programmer web yang berdedikasi dengan pengalaman dalam membangun dan mengembangkan
+          aplikasi web yang responsif dan user-friendly. Saya memiliki pemahaman mendalam tentang pengembangan
+          front-end dan back-end, serta berpengalaman dalam bekerja dengan berbagai alat dan teknologi modern.
+        </p>
+        <button>Hubungi Saya</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience">
+    <h2>Pengalaman Saya</h2>
+
+    <div class="experience-box">
+      <p><strong>1. Web Developer – PT. Teknologi Inovatif (Januari 2020 – Mei 2022)</strong></p>
+      <p>
+        Sebagai Web Developer di PT. Teknologi Inovatif, saya bertanggung jawab untuk merancang, mengembangkan, dan memelihara
+        berbagai situs web serta aplikasi web untuk klien dari berbagai sektor industri.
+      </p>
+      <p>
+        Merancang dan mengimplementasikan front-end menggunakan HTML5, CSS3, dan JavaScript (React.js) agar tampilan responsif
+        dan ramah pengguna. Mengembangkan back-end dengan Node.js dan Express, serta mengelola database MongoDB dan MySQL.
+      </p>
+    </div>
+
+    <div class="experience-box">
+      <p><strong>2. Senior Web Developer – CV. Kreatif Digital (Juli 2022 – Sekarang)</strong></p>
+      <p>
+        Sebagai Senior Web Developer di CV. Kreatif Digital, saya memimpin tim pengembangan web untuk berbagai proyek skala besar.
+        Fokus saya adalah merancang sistem web yang efisien, aman, dan skalabel.
+      </p>
+      <p>
+        Memimpin pengembangan aplikasi berbasis MERN Stack (MongoDB, Express, React, Node.js). Mendesain RESTful API untuk integrasi
+        layanan pihak ketiga, serta mengoptimalkan performa aplikasi melalui teknik lazy loading dan server-side rendering (SSR).
+      </p>
+    </div>
+  </section>
+
+  <section class="projects">
+    <h2>Project Saya</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-img"></div>
+        <p>Project 1</p>
+        <button>Lihat Detail</button>
+      </div>
+      <div class="project-card">
+        <div class="project-img"></div>
+        <p>Project 2</p>
+        <button>Lihat Detail</button>
+      </div>
+      <div class="project-card">
+        <div class="project-img"></div>
+        <p>Project 3</p>
+        <button>Lihat Detail</button>
+      </div>
+      <div class="project-card">
+        <div class="project-img"></div>
+        <p>Project 4</p>
+        <button>Lihat Detail</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Copyright ©2025 Shafwan Nola Insany</p>
+  </footer>
+
+</body>
+</html>
